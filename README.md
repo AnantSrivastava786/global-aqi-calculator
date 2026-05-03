@@ -1,6 +1,6 @@
 # 🌍 Global Real-Time AQI Tracker
 
-**Live Demo:** https://anantsrivastava786.github.io/global-aqi-calculator/
+**Live Demo:** https://a-srivastav.github.io/global-aqi-calculator/
 
 ## 📌 Project Overview
 The Global Real-Time AQI Tracker is a dynamic, front-end web application that allows users to monitor the Air Quality Index (AQI) of any location worldwide. Built with a focus on user experience and reliable data retrieval, the application dynamically adjusts its UI based on real-time environmental health metrics.
